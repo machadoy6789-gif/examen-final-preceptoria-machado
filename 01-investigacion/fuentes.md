@@ -1,6 +1,6 @@
 # Fuentes de investigación (Perplexity)
 
-**Enlace compartido del hilo de Perplexity:**
+**Enlace compartido del hilo de Perplexity:** https://www.perplexity.ai/session/8a0a8ed6-55b0-4ce5-b8ac-5425f7a55037
 
 ---
 
@@ -13,5 +13,5 @@
 - **Dato obtenido:** La preceptoría debe detectar las señales, contener a quien recibe las burlas, comunicar a dirección y al equipo de orientación, registrar lo ocurrido y hacer seguimiento. No debe resolver el caso sola ni sancionar por su cuenta. La escuela puede y debe intervenir aunque el hecho ocurra fuera del horario o del edificio, si afecta la convivencia escolar.
 
 ## Búsqueda 3
-- **Pregunta que hice:**
-- **Dato obtenido:**
+- **Pregunta que hice:** ¿Qué le corresponde hacer a la preceptoría, y qué acciones conviene y que estrategias de prevención y de comunicación escuela–familia sobre el uso responsable de celulares y redes
+- **Dato obtenido:** La preceptoría debe acompañar el uso responsable de celulares y redes desde su rol pedagógico: observar señales, conversar con los estudiantes, registrar situaciones, comunicar a dirección y orientación, y articular con las familias. No le corresponde revisar teléfonos por la fuerza ni actuar como policía del aula; su tarea es educar, prevenir y derivar cuando hay riesgo.
