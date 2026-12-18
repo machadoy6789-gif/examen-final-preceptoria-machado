@@ -6,7 +6,7 @@
 
 ## Búsqueda 1
 - **Pregunta que hice:**
-- **Dato obtenido:**
+- **Dato obtenido:** La preceptoría puede liderar la respuesta cotidiana, pero el abordaje debe ser institucional: dirección, docentes, equipo de orientación, familias y, cuando sea necesario, autoridades externas. Conviene plasmar estas acciones en el Acuerdo Escolar de Convivencia y en el Consejo Escolar de Convivencia para que no dependan de la buena voluntad de una sola persona.
 
 ## Búsqueda 2
 - **Pregunta que hice:**
