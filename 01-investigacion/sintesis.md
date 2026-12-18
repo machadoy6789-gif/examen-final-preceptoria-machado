@@ -8,4 +8,4 @@
 3. Subí el archivo a la carpeta `01-investigacion` **únicamente** (a esta misma carpeta).
 Estructura del informe
 
-**Sintesis**: https://notebooklm.link.google/8EUDgwUQxX1d
+
